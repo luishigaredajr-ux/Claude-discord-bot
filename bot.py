@@ -4,15 +4,6 @@ import os
 
 DISCORD_TOKEN = os.environ.get("DISCORD_TOKEN")
 CLAUDE_API_KEY = os.environ.get("CLAUDE_API_KEY")
-```
-
-This tells Python to look for your keys in environment variables instead of having them written in the code. You'll set those variables in Render later.
-
-Also double check your **requirements.txt** and make sure it only contains:
-```
-discord.py
-anthropic
-cpcoj5-qZUI9rE2eXS5GQxomkPIwLQm7sAg-uXU9aAAA"
 
 intents = discord.Intents.default()
 intents.message_content = True
